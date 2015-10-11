@@ -23,7 +23,7 @@ public void onMessage(SkypeMessageReceivedEvent event) {
     // If the message equals "ping" we will send a reply pong!
     if (message.equals("ping") {
         // Send a message to the conversation where the message was recieved
-	e.reply("pong!"); 
+        e.reply("pong!"); 
     }
 }
 ```
