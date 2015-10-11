@@ -1,5 +1,3 @@
-# Getting started
-
 ###1. Creating the Skype instance
 First enter your Skype login username and password
 
