@@ -7,7 +7,7 @@ Example usage:
 
 Prints: **This is bold text**
 
-If you would like to send html that is not included in the Chat class you can just incorporate it straight into your string
+If you would like to send html that is not included in the Chat class you can just incorporate it straight into your string.
 
 Example:
 
