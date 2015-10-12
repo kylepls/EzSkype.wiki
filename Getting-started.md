@@ -3,8 +3,7 @@ First enter your Skype login username and password
 
 ```java
 // Enter the Skype login info here and login
-// The 1 is how many threads we want for packet IO, 1 should be fine for now
-EzSkype ezSkype = new EzSkype(new SkypeCredentials("username", "password"), 1);
+EzSkype ezSkype = new EzSkype(new SkypeCredentials("username", "password"));
 
 // Send the login information to Skype and start all threads
 ezSkype.login();
